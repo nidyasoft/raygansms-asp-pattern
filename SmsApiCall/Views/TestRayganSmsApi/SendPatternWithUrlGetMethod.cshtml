@@ -1,0 +1,70 @@
+﻿@model SmsApiCall.Models.ApiCallModel
+
+@{
+    ViewData["Title"] = "SendPatternWithUrlGetMethod";
+}
+
+<h1>SendPatternWithUrlGetMethod</h1>
+
+<h4>ApiCallModel</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="SendPatternWithUrlGetMethod">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="accessHash" class="control-label"></label>
+                <input asp-for="accessHash" class="form-control" />
+                <span asp-validation-for="accessHash" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PhoneNumber" class="control-label"></label>
+                <input asp-for="PhoneNumber" class="form-control" />
+                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PatternId" class="control-label"></label>
+                <input asp-for="PatternId" class="form-control" />
+                <span asp-validation-for="PatternId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="token1" class="control-label"></label>
+                <input asp-for="token1" class="form-control" />
+                <span asp-validation-for="token1" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="token2" class="control-label"></label>
+                <input asp-for="token2" class="form-control" />
+                <span asp-validation-for="token2" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="token3" class="control-label"></label>
+                <input asp-for="token3" class="form-control" />
+                <span asp-validation-for="token3" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="RecNumber" class="control-label"></label>
+                <input asp-for="RecNumber" class="form-control" />
+                <span asp-validation-for="RecNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Smsclass" class="control-label"></label>
+                <input asp-for="Smsclass" class="form-control" />
+                <span asp-validation-for="Smsclass" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+
+        <p>@ViewBag.Result</p>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
